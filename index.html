@@ -211,12 +211,12 @@ body {
 
 <div class="header">
   <h1>English Diary Trainer</h1>
-  <div class="date-badge">Nov 27, 2026</div>
+  <div class="date-badge">Dec 05, 2026</div>
 </div>
 
 <div class="diary-original">
   <div class="label">TODAY'S DIARY</div>
-  I got up at 0530 then went to office on foot.
+  I got up at 0630 then went to gym.
 </div>
 
 <div class="tabs">
@@ -242,264 +242,262 @@ body {
 
 <script>
 // ==================== DATA ====================
-const diaryOriginal = "I got up at 0530 then went to office on foot.";;;;;;;;;;;;;;;;;;;;;;;
+const diaryOriginal = "I got up at 0630 then went to gym.";;;;;;;;;;;;;;;;;;;;;;;;
 
-const diaryCorrected = "I got up at 5:30 a.m. today. Then, I got dressed and left my apartment. I decided to go to the office on foot. It was a cool Friday morning, but the walk was very pleasant. Walking to work helped me stay healthy and focused. I arrived at the office early before anyone else. It was a fantastic start to the day.";;;;;;;;;;;;;;;;;;;;;;;
+const diaryCorrected = "I got up at 6:30 a.m. on Saturday morning. After stretching for a few minutes, I went to the gym. The gym was not very crowded early in the morning. I completed my usual workout routine for about an hour. Exercising early helped me feel refreshed and energized for the weekend. On my way back home, I stopped at a local cafe to buy breakfast. I plan to relax and read a book for the rest of the day.";;;;;;;;;;;;;;;;;;;;;;;;
 
 const vocabQuestions = [
   {
-    "q": "「5時30分に起きる」と言う場合、時刻の前に置く適切な前置詞を選びなさい。",
-    "sentence": "I got up _____ 5:30 a.m. this morning.",
+    "q": "「ジムに行く」と言う場合、gymの前に必要な冠詞は何ですか？",
+    "sentence": "I got up early and went to _____ gym.",
     "choices": [
-      "on",
-      "at",
-      "in",
-      "to"
-    ],
-    "answer": 1,
-    "explain": "具体的な「時刻」を表す場合は前置詞 at を使用します。"
-  },
-  {
-    "q": "「オフィスに行く」と言う際、名詞 office の前に必要な冠詞を選びなさい。",
-    "sentence": "I went to _____ office on foot.",
-    "choices": [
+      "the",
       "a",
       "an",
-      "the",
-      "（不要）"
+      " (なし)"
     ],
-    "answer": 2,
-    "explain": "特定の自分の職場を指すため、定冠詞 the をつけて to the office とするのが自然です。"
+    "answer": 0,
+    "explain": "特定の施設や日常的によく行く特定の場所（ジム、銀行、スーパーなど）を表す場合、定冠詞 'the' をつけて 'go to the gym' とするの自然です。"
   },
   {
-    "q": "「徒歩で」を表す正しい前置詞の表現を選びなさい。",
-    "sentence": "He usually goes to work _____ foot.",
+    "q": "時刻を表す前に置く適切な前置詞を選んでください。",
+    "sentence": "I usually wake up _____ 6:30 in the morning.",
     "choices": [
-      "by",
-      "with",
+      "at",
       "on",
-      "in"
+      "in",
+      "for"
     ],
-    "answer": 2,
-    "explain": "「徒歩で」は on foot と表現します。他の移動手段（by train, by car）とは異なり by foot とは言いません。"
+    "answer": 0,
+    "explain": "特定の時刻の前には前置詞 'at' を使用します（例：at 6:30）。'on' は曜日や日付、'in' は月や年に使います。"
   },
   {
-    "q": "「起きる」を意味する get up の過去形を選びなさい。",
-    "sentence": "I _____ up at 5:30 a.m. today.",
+    "q": "「〜してからジムに行った」と順序を表す接続詞として適切なものを選んでください。",
+    "sentence": "I got up at 6:30 a.m. _____ went to the gym.",
+    "choices": [
+      "and then",
+      "so that",
+      "although",
+      "despite"
+    ],
+    "answer": 0,
+    "explain": "「起きて、それからジムに行った」という出来事の順序を表すには 'and then'（そしてその後）が最も自然です。"
+  },
+  {
+    "q": "「土曜日の朝に」と表す場合の適切な前置詞を選んでください。",
+    "sentence": "I like to work out _____ Saturday morning.",
+    "choices": [
+      "on",
+      "in",
+      "at",
+      "to"
+    ],
+    "answer": 0,
+    "explain": "特定の日や曜日の朝・夜を表すときは 'on' を使います（例：on Saturday morning）。"
+  },
+  {
+    "q": "「起きる」を意味する熟語で、過去形として適切な形を選んでください。",
+    "sentence": "Yesterday, I _____ up early to go for a run.",
     "choices": [
       "got",
-      "getted",
+      "get",
       "gotten",
       "getting"
     ],
     "answer": 0,
-    "explain": "動詞 get の過去形は got です。「起きる」の過去形は got up になります。"
+    "explain": "日記など過去の出来事を書く際は過去形を用います。「起きる」の 'get up' の過去形は 'got up' です。"
   },
   {
-    "q": "文脈に合う「到着する」を意味する動詞を選びなさい。",
-    "sentence": "I _____ at the office earlier than usual.",
+    "q": "「運動をする」という意味の表現として文脈に合う動詞を選んでください。",
+    "sentence": "I usually _____ out at the local fitness center twice a week.",
     "choices": [
-      "reached to",
-      "arrived",
-      "approached at",
-      "attended in"
+      "work",
+      "make",
+      "take",
+      "run"
     ],
-    "answer": 1,
-    "explain": "arrive は建物の地点などを指す場合に arrive at を用います。reach は他動詞のため前置詞（to）は不要です。"
+    "answer": 0,
+    "explain": "「ジムで筋トレや運動をする」という意味の動詞句は 'work out' です。"
   },
   {
-    "q": "「徒歩で通勤する」と言い換える際に最適な動詞を選びなさい。",
-    "sentence": "I _____ to work this morning instead of taking the train.",
+    "q": "「リフレッシュした気分になる」を表す過去分詞（形容詞的用法）を選んでください。",
+    "sentence": "After working out, I felt completely _____.",
     "choices": [
-      "ran",
-      "drove",
-      "walked",
-      "rode"
+      "refreshed",
+      "refresh",
+      "refreshing",
+      "refreshes"
     ],
-    "answer": 2,
-    "explain": "「徒歩で行った」を動詞一文字で表すには walked（歩いた）が最も適しています。"
+    "answer": 0,
+    "explain": "人の感情や状態（〜させられた、〜を感じた）を表す場合は過去分詞形の 'refreshed' を使用します。"
   },
   {
-    "q": "動作の順序を表す「それから・その後」に当たる副詞を選びなさい。",
-    "sentence": "I got up early, and _____ I got ready for work.",
+    "q": "「帰宅途中に」を意味するフレーズに入れる前置詞を選んでください。",
+    "sentence": "_____ my way back home, I stopped at a coffee shop.",
     "choices": [
-      "after",
-      "later than",
-      "then",
-      "so that"
+      "On",
+      "In",
+      "At",
+      "By"
     ],
-    "answer": 2,
-    "explain": "一連の動作の順番を表す時は and then や then（それから）を使います。"
-  },
-  {
-    "q": "「午前5時30分」を表記する際の最も標準的な表現を選びなさい。",
-    "sentence": "The train leaves at 5:30 _____.",
-    "choices": [
-      "o'clock a.m.",
-      "a.m.",
-      "hours",
-      "in morning"
-    ],
-    "answer": 1,
-    "explain": "数字＋a.m. が標準的です。5:30 o'clock a.m. のように o'clock と a.m. を重ねる表記は誤りです。"
+    "answer": 0,
+    "explain": "「〜へ行く途中で / 帰る途中で」は 'on one's way to ~ / on one's way home' というフレーズを使います。"
   }
 ];
 const listeningQuestions = [
   {
-    "text": "I got up at 5:30 a.m. today.",
+    "text": "I got up at 6:30 a.m. on Saturday morning.",
     "q": "What time did the speaker wake up?",
     "choices": [
-      "At 5:00 a.m.",
-      "At 5:30 a.m.",
-      "At 6:00 a.m.",
-      "At 6:30 a.m."
-    ],
-    "answer": 1
-  },
-  {
-    "text": "Then, I got dressed and left my apartment.",
-    "q": "What did the speaker do after getting dressed?",
-    "choices": [
-      "Ate breakfast",
-      "Left the apartment",
-      "Checked emails",
-      "Called a cab"
-    ],
-    "answer": 1
-  },
-  {
-    "text": "I decided to go to the office on foot.",
-    "q": "How did the speaker travel to work?",
-    "choices": [
-      "By train",
-      "By bus",
-      "On foot",
-      "By bicycle"
-    ],
-    "answer": 2
-  },
-  {
-    "text": "Walking to work helped me stay healthy and focused.",
-    "q": "What was the benefit of walking to work according to the speaker?",
-    "choices": [
-      "It helped them stay healthy and focused.",
-      "It saved money.",
-      "It was faster.",
-      "It helped them meet friends."
+      "At 6:30 a.m.",
+      "At 7:00 a.m.",
+      "At 6:00 p.m.",
+      "At 7:30 a.m."
     ],
     "answer": 0
   },
   {
-    "text": "I arrived at the office early before anyone else.",
-    "q": "When did the speaker arrive at the office?",
+    "text": "After stretching for a few minutes, I went to the gym.",
+    "q": "What did the speaker do right before going to the gym?",
     "choices": [
-      "Right on time",
-      "A few minutes late",
-      "During lunch",
-      "Early, before anyone else"
+      "Stretched for a few minutes",
+      "Ate a heavy breakfast",
+      "Took a long shower",
+      "Read a book"
     ],
-    "answer": 3
+    "answer": 0
+  },
+  {
+    "text": "The gym was not very crowded early in the morning.",
+    "q": "How was the gym condition in the early morning?",
+    "choices": [
+      "It was not very crowded.",
+      "It was completely full.",
+      "It was closed for maintenance.",
+      "It was very noisy."
+    ],
+    "answer": 0
+  },
+  {
+    "text": "I completed my usual workout routine for about an hour.",
+    "q": "How long did the workout routine take?",
+    "choices": [
+      "About one hour",
+      "About two hours",
+      "Thirty minutes",
+      "Fifteen minutes"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "On my way back home, I stopped at a local cafe to buy breakfast.",
+    "q": "Why did the speaker visit the local cafe?",
+    "choices": [
+      "To buy breakfast",
+      "To meet a friend",
+      "To work on a computer",
+      "To purchase coffee beans"
+    ],
+    "answer": 0
   }
 ];
 const readingPassage = `MEMORANDUM
-TO: All Staff
-FROM: Human Resources Department
-DATE: Friday, November 27, 2026
-SUBJECT: Results of Employee Morning Commute Survey
 
-Recent survey findings show a growing trend among employees who <span class="highlight">commute</span> on foot rather than relying on public transportation. On Friday morning, several team members reported waking up as early as 5:30 a.m. to incorporate walking into their morning routine. According to responses, walking to the office allows staff members to start their workday feeling <span class="highlight">energized</span> and mentally refreshed.
+Date: December 5, 2026
+To: Fitness Center Management
+From: Operations Team
 
-Furthermore, employees who arrive early report higher levels of focus during the morning hours. HR strongly encourages employees to explore alternative, healthy ways to travel to work. As part of our annual wellness program, we are planning to <span class="highlight">implement</span> a physical activity incentive next month. Participants who track their daily walks will be eligible for various <span class="highlight">rewards</span>.
+According to the automated access logs for Saturday, December 5, 2026, member turnout at the center peaked during the early morning hours. A significant number of members arrived around 6:30 a.m. to <span class="highlight">commence</span> their weekend routines. Data indicates that early attendees generally spent approximately sixty minutes participating in physical <span class="highlight">exertion</span>, including weight training and cardio exercises.
 
-Please review the attached guideline for further details regarding physical wellness options. If you have any questions or suggestions, feel free to contact the HR office directly.`;
+The decision by many members to visit early appears to correlate with lower <span class="highlight">occupancy</span> levels, which allowed for uninterrupted access to equipment. Additionally, local businesses near the facility reported an increase in morning foot traffic, particularly cafes serving breakfast items. Overall, maintaining early operating hours continues to be a <span class="highlight">vital</span> service for members seeking to <span class="highlight">boost</span> their energy levels before engaging in leisure activities for the rest of the weekend.`;
 
 const readingQuestions = [
   {
-    "q": "What is the main purpose of the memorandum?",
+    "q": "What is the main topic of the memorandum?",
     "choices": [
-      "To share the results of a commute survey and promote wellness",
-      "To announce a change in working hours",
-      "To complain about train delays",
-      "To invite employees to a morning breakfast event"
+      "An analysis of morning gym facility usage",
+      "A proposal to increase membership fees",
+      "A schedule for upcoming fitness classes",
+      "A repair announcement for exercise equipment"
     ],
     "answer": 0
   },
   {
-    "q": "What time did some employees wake up according to the survey?",
+    "q": "What time did many members arrive at the fitness center on December 5?",
     "choices": [
-      "At 5:00 a.m.",
-      "At 5:30 a.m.",
-      "At 6:00 a.m.",
-      "At 7:00 a.m."
-    ],
-    "answer": 1
-  },
-  {
-    "q": "What positive effect of walking to work is mentioned in the text?",
-    "choices": [
-      "Saving money on transportation",
-      "Avoiding morning traffic jams",
-      "Feeling energized and refreshed",
-      "Meeting coworkers on the way"
-    ],
-    "answer": 2
-  },
-  {
-    "q": "What will HR introduce next month?",
-    "choices": [
-      "A physical activity incentive program",
-      "A new train pass scheme",
-      "A mandatory exercise class",
-      "A flexible work schedule"
+      "Around 6:30 a.m.",
+      "Around 8:00 a.m.",
+      "Around 12:00 p.m.",
+      "Around 6:30 p.m."
     ],
     "answer": 0
   },
   {
-    "q": "The word 'implement' in paragraph 2 is closest in meaning to:",
+    "q": "According to the passage, why did members prefer visiting early?",
     "choices": [
-      "cancel",
-      "introduce",
+      "Because occupancy levels were lower",
+      "Because membership rates were discounted",
+      "Because personal trainers were free",
+      "Because the facility was closing early"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "What benefit did nearby local businesses experience?",
+    "choices": [
+      "An increase in morning foot traffic",
+      "Free advertising from the fitness center",
+      "More parking spaces for customers",
+      "Higher sales of sports apparel"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "The word 'commence' in paragraph 1 is closest in meaning to:",
+    "choices": [
+      "begin",
+      "finish",
       "delay",
-      "inspect"
+      "cancel"
     ],
-    "answer": 1
+    "answer": 0
   }
 ];
 const speakingExercises = [
   {
-    "target": "I got up at 5:30 a.m. today.",
-    "hint": "今日、私は午前5時30分に起きました。",
-    "focus": "時刻の前に置く前置詞 at と時刻の表記 (5:30 a.m.)"
+    "target": "I got up at 6:30 a.m. on Saturday morning.",
+    "hint": "私は土曜日の朝6時半に起きました。",
+    "focus": "時刻の前に at、曜日の前に on を正しく使う練習。"
   },
   {
-    "target": "Then, I got dressed and left my apartment.",
-    "hint": "それから服を着替えてアパートを出ました。",
-    "focus": "文頭の接続副詞 Then（それから）と get dressed（着替える）"
+    "target": "After stretching for a few minutes, I went to the gym.",
+    "hint": "数分間ストレッチをした後、ジムに行きました。",
+    "focus": "go to the gym のように場所へ向かう前置詞 to と冠詞 the の発音。"
   },
   {
-    "target": "I decided to go to the office on foot.",
-    "hint": "徒歩でオフィスに行くことに決めました。",
-    "focus": "decide to do（〜することに決める）と on foot（徒歩で）"
+    "target": "The gym was not very crowded early in the morning.",
+    "hint": "朝早い時間帯だったので、ジムはそれほど混雑していませんでした。",
+    "focus": "crowded（混雑した）の発音と early in the morning の表現。"
   },
   {
-    "target": "It was a cool Friday morning, but the walk was very pleasant.",
-    "hint": "涼しい金曜日の朝でしたが、歩きはとても心地よかったです。",
-    "focus": "曜日・天候を表す It と形容詞 pleasant（心地よい）"
+    "target": "I completed my usual workout routine for about an hour.",
+    "hint": "約1時間、いつものトレーニングメニューをこなしました。",
+    "focus": "workout routine の自然な発音と時間の長さを表す for about an hour。"
   },
   {
-    "target": "Walking to work helped me stay healthy and focused.",
-    "hint": "徒歩通勤は健康と集中力を保つのに役立ちました。",
-    "focus": "動名詞の主語 Walking to work と help + 目的語 + 原形動詞"
+    "target": "Exercising early helped me feel refreshed and energized for the weekend.",
+    "hint": "早めに運動したおかげで、週末に向けてリフレッシュし活力が湧きました。",
+    "focus": "動名詞 Exercising を主語にした文構造と refreshed / energized の形容詞表現。"
   },
   {
-    "target": "I arrived at the office early before anyone else.",
-    "hint": "誰よりも早くオフィスに到着しました。",
-    "focus": "地点への到着を表す arrive at と比較表現 before anyone else"
+    "target": "On my way back home, I stopped at a local cafe to buy breakfast.",
+    "hint": "家に戻る途中で、朝食を買うために地元のカフェに立ち寄りました。",
+    "focus": "On my way back home（帰宅途中で）や stop at（〜に立ち寄る）のフレーズ。"
   },
   {
-    "target": "It was a fantastic start to the day.",
-    "hint": "一日の素晴らしいスタートになりました。",
-    "focus": "「〜へのスタート」を表す start to ... の前置詞使い"
+    "target": "I plan to relax and read a book for the rest of the day.",
+    "hint": "一日の残りの時間は、ゆっくりリラックスして本を読む予定です。",
+    "focus": "plan to + 動詞の原形、および for the rest of the day の表現。"
   }
 ];
 // ==================== STATE ====================
