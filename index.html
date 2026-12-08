@@ -211,12 +211,12 @@ body {
 
 <div class="header">
   <h1>English Diary Trainer</h1>
-  <div class="date-badge">Dec 05, 2026</div>
+  <div class="date-badge">Dec 09, 2026</div>
 </div>
 
 <div class="diary-original">
   <div class="label">TODAY'S DIARY</div>
-  I got up at 0630 then went to gym.
+  I got up at 0600 at the hotel in Takayama.
 </div>
 
 <div class="tabs">
@@ -242,26 +242,14 @@ body {
 
 <script>
 // ==================== DATA ====================
-const diaryOriginal = "I got up at 0630 then went to gym.";;;;;;;;;;;;;;;;;;;;;;;;
+const diaryOriginal = "I got up at 0600 at the hotel in Takayama.";;;;;;;;;;;;;;;;;;;;;;;;;
 
-const diaryCorrected = "I got up at 6:30 a.m. on Saturday morning. After stretching for a few minutes, I went to the gym. The gym was not very crowded early in the morning. I completed my usual workout routine for about an hour. Exercising early helped me feel refreshed and energized for the weekend. On my way back home, I stopped at a local cafe to buy breakfast. I plan to relax and read a book for the rest of the day.";;;;;;;;;;;;;;;;;;;;;;;;
+const diaryCorrected = "I woke up at 6:00 a.m. at my hotel in Takayama. The morning air in the mountains was very crisp and clear. I enjoyed a traditional breakfast served in the dining area. After eating, I checked out of the hotel around 7:30 a.m. I walked toward the famous Miyagawa Morning Market nearby. Browsing the local crafts and fresh produce was a delightful experience. It turned out to be a perfect start to my sightseeing trip.";;;;;;;;;;;;;;;;;;;;;;;;;
 
 const vocabQuestions = [
   {
-    "q": "「ジムに行く」と言う場合、gymの前に必要な冠詞は何ですか？",
-    "sentence": "I got up early and went to _____ gym.",
-    "choices": [
-      "the",
-      "a",
-      "an",
-      " (なし)"
-    ],
-    "answer": 0,
-    "explain": "特定の施設や日常的によく行く特定の場所（ジム、銀行、スーパーなど）を表す場合、定冠詞 'the' をつけて 'go to the gym' とするの自然です。"
-  },
-  {
-    "q": "時刻を表す前に置く適切な前置詞を選んでください。",
-    "sentence": "I usually wake up _____ 6:30 in the morning.",
+    "q": "日常英語での時刻の一般的な表現として、最も適切なものを1つ選びなさい。元の「0600」は軍事用語の表記です。",
+    "sentence": "I woke up _____ 6:00 a.m. at the hotel.",
     "choices": [
       "at",
       "on",
@@ -269,235 +257,239 @@ const vocabQuestions = [
       "for"
     ],
     "answer": 0,
-    "explain": "特定の時刻の前には前置詞 'at' を使用します（例：at 6:30）。'on' は曜日や日付、'in' は月や年に使います。"
+    "explain": "特定の時刻を表すときは前置詞「at」を使用します。「0600」のような4桁表記は軍事時計（military time）で使われるため、日常会話や日記では「6:00 a.m.」とするのが自然です。"
   },
   {
-    "q": "「〜してからジムに行った」と順序を表す接続詞として適切なものを選んでください。",
-    "sentence": "I got up at 6:30 a.m. _____ went to the gym.",
+    "q": "特定の「ホテル」に滞在していたことを表す適切な前置詞を選びなさい。",
+    "sentence": "I stayed _____ a hotel near the train station.",
     "choices": [
-      "and then",
-      "so that",
-      "although",
-      "despite"
+      "at",
+      "to",
+      "by",
+      "over"
     ],
     "answer": 0,
-    "explain": "「起きて、それからジムに行った」という出来事の順序を表すには 'and then'（そしてその後）が最も自然です。"
+    "explain": "「ホテルに滞在する・居る」という地点を表す場合、前置詞は「at」が最も一般的です。"
   },
   {
-    "q": "「土曜日の朝に」と表す場合の適切な前置詞を選んでください。",
-    "sentence": "I like to work out _____ Saturday morning.",
+    "q": "「起きる」を意味する過去形の動詞フレーズとして適切なものを選びなさい。",
+    "sentence": "I _____ up early this morning to watch the sunrise.",
     "choices": [
-      "on",
+      "woke",
+      "waken",
+      "waking",
+      "was wake"
+    ],
+    "answer": 0,
+    "explain": "「目を覚ます」の過去形は「woke up」です。「got up」（床から出た）も正解ですが、過去の出来事なので過去形を選ぶ必要があります。"
+  },
+  {
+    "q": "特定の場所（高山市）の中にあることを示す適切な前置詞を選びなさい。",
+    "sentence": "The hotel is located _____ Takayama.",
+    "choices": [
       "in",
+      "on",
       "at",
       "to"
     ],
     "answer": 0,
-    "explain": "特定の日や曜日の朝・夜を表すときは 'on' を使います（例：on Saturday morning）。"
+    "explain": "都市や地域などの広い場所の中に位置することを示す場合は前置詞「in」を使用します。"
   },
   {
-    "q": "「起きる」を意味する熟語で、過去形として適切な形を選んでください。",
-    "sentence": "Yesterday, I _____ up early to go for a run.",
+    "q": "「ホテルをチェックアウトする」の適切な英語表現を選びなさい。",
+    "sentence": "We checked _____ the hotel at 7:30 a.m.",
     "choices": [
-      "got",
-      "get",
-      "gotten",
-      "getting"
+      "out of",
+      "away from",
+      "off",
+      "back"
     ],
     "answer": 0,
-    "explain": "日記など過去の出来事を書く際は過去形を用います。「起きる」の 'get up' の過去形は 'got up' です。"
+    "explain": "「〜からチェックアウトする（退室・精算する）」は「check out of [施設]」の形で表現します。"
   },
   {
-    "q": "「運動をする」という意味の表現として文脈に合う動詞を選んでください。",
-    "sentence": "I usually _____ out at the local fitness center twice a week.",
+    "q": "「爽やかで引き締まった（朝の）空気」を表す形容詞を選びなさい。",
+    "sentence": "The morning air was very _____ and refreshing.",
     "choices": [
-      "work",
-      "make",
-      "take",
-      "run"
+      "crisp",
+      "hard",
+      "heavy",
+      "thick"
     ],
     "answer": 0,
-    "explain": "「ジムで筋トレや運動をする」という意味の動詞句は 'work out' です。"
+    "explain": "「crisp」は「（天候・空気などが）爽やかな、澄んで肌寒い」という意味があり、朝の心地よい冷気を表すのにぴったりな形容詞です。"
   },
   {
-    "q": "「リフレッシュした気分になる」を表す過去分詞（形容詞的用法）を選んでください。",
-    "sentence": "After working out, I felt completely _____.",
+    "q": "「〜に向かって歩く」という意味を表す適切な前置詞を選びなさい。",
+    "sentence": "I walked _____ the morning market after breakfast.",
     "choices": [
-      "refreshed",
-      "refresh",
-      "refreshing",
-      "refreshes"
+      "toward",
+      "into",
+      "onto",
+      "throughout"
     ],
     "answer": 0,
-    "explain": "人の感情や状態（〜させられた、〜を感じた）を表す場合は過去分詞形の 'refreshed' を使用します。"
+    "explain": "「〜の方へ、〜に向かって（方向）」を表すには「toward(s)」を使います。"
   },
   {
-    "q": "「帰宅途中に」を意味するフレーズに入れる前置詞を選んでください。",
-    "sentence": "_____ my way back home, I stopped at a coffee shop.",
+    "q": "「結果として〜になる・判明する」という意味の句動詞を選びなさい。",
+    "sentence": "It _____ out to be a perfect start to my trip.",
     "choices": [
-      "On",
-      "In",
-      "At",
-      "By"
+      "turned",
+      "made",
+      "came",
+      "went"
     ],
     "answer": 0,
-    "explain": "「〜へ行く途中で / 帰る途中で」は 'on one's way to ~ / on one's way home' というフレーズを使います。"
+    "explain": "「turn out to be ~」で「結局〜ということになる」「〜だと判明する」という意味になります。"
   }
 ];
 const listeningQuestions = [
   {
-    "text": "I got up at 6:30 a.m. on Saturday morning.",
-    "q": "What time did the speaker wake up?",
+    "text": "I woke up at 6:00 a.m. at my hotel in Takayama.",
+    "q": "Where did the speaker wake up?",
     "choices": [
+      "At a hotel in Takayama",
+      "At a train station",
+      "At a morning market",
+      "At a friend's house"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "The morning air in the mountains was very crisp and clear.",
+    "q": "How was the weather or air described in the morning?",
+    "choices": [
+      "Crisp and clear",
+      "Hot and humid",
+      "Rainy and foggy",
+      "Windy and dusty"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "I enjoyed a traditional breakfast served in the dining area.",
+    "q": "What did the speaker do in the dining area?",
+    "choices": [
+      "Ate a traditional breakfast",
+      "Met a tour guide",
+      "Paid for the hotel room",
+      "Bought souvenir items"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "After eating, I checked out of the hotel around 7:30 a.m.",
+    "q": "What time did the speaker check out of the hotel?",
+    "choices": [
+      "Around 7:30 a.m.",
+      "At 6:00 a.m.",
+      "Around 8:30 a.m.",
+      "At 9:00 a.m."
+    ],
+    "answer": 0
+  },
+  {
+    "text": "I walked toward the famous Miyagawa Morning Market nearby.",
+    "q": "Where did the speaker go after leaving the hotel?",
+    "choices": [
+      "To the Miyagawa Morning Market",
+      "To the Takayama Station",
+      "To a local museum",
+      "To a bus terminal"
+    ],
+    "answer": 0
+  }
+];
+const readingPassage = `On Wednesday, December 9, 2026, a site inspection of hospitality <span class="highlight">accommodations</span> and regional tourism in Takayama was conducted. The primary goal of this visit was to evaluate overall guest satisfaction and local infrastructure. The evaluator stayed overnight at a central hotel to review operations firsthand. The schedule commenced early, with the evaluator rising at 6:00 a.m. to inspect morning services. The lodging facility offered <span class="highlight">exceptional</span> customer service, featuring a high-quality regional breakfast and an <span class="highlight">efficient</span> checkout process completed by 7:30 a.m. Afterwards, the evaluator conducted a walkthrough of the nearby Miyagawa Morning Market to assess vendor activity and foot traffic. Preliminary findings suggest that Takayama successfully maintains its rich cultural heritage while adapting to international tourism demands. Overall, the local facilities demonstrate high standards of service quality and operational <span class="highlight">efficiency</span>. A comprehensive report containing further recommendations will be delivered in the <span class="highlight">subsequent</span> quarterly meeting.`;
+
+const readingQuestions = [
+  {
+    "q": "What is the main purpose of the report?",
+    "choices": [
+      "To evaluate hotel accommodations and tourism in Takayama",
+      "To advertise a new morning market in Gifu Prefecture",
+      "To announce a change in train schedules",
+      "To complain about poor hotel services"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "What time did the evaluator get up on December 9?",
+    "choices": [
+      "At 6:00 a.m.",
       "At 6:30 a.m.",
       "At 7:00 a.m.",
-      "At 6:00 p.m.",
       "At 7:30 a.m."
     ],
     "answer": 0
   },
   {
-    "text": "After stretching for a few minutes, I went to the gym.",
-    "q": "What did the speaker do right before going to the gym?",
+    "q": "What is mentioned about the hotel's checkout process?",
     "choices": [
-      "Stretched for a few minutes",
-      "Ate a heavy breakfast",
-      "Took a long shower",
-      "Read a book"
+      "It was completed efficiently by 7:30 a.m.",
+      "It took longer than expected due to heavy crowds",
+      "It was delayed until late afternoon",
+      "It required online pre-registration"
     ],
     "answer": 0
   },
   {
-    "text": "The gym was not very crowded early in the morning.",
-    "q": "How was the gym condition in the early morning?",
+    "q": "What place was inspected after leaving the hotel?",
     "choices": [
-      "It was not very crowded.",
-      "It was completely full.",
-      "It was closed for maintenance.",
-      "It was very noisy."
+      "The Miyagawa Morning Market",
+      "A traditional tea house",
+      "The historic train station",
+      "A regional souvenir factory"
     ],
     "answer": 0
   },
   {
-    "text": "I completed my usual workout routine for about an hour.",
-    "q": "How long did the workout routine take?",
+    "q": "When will further recommendations be presented?",
     "choices": [
-      "About one hour",
-      "About two hours",
-      "Thirty minutes",
-      "Fifteen minutes"
-    ],
-    "answer": 0
-  },
-  {
-    "text": "On my way back home, I stopped at a local cafe to buy breakfast.",
-    "q": "Why did the speaker visit the local cafe?",
-    "choices": [
-      "To buy breakfast",
-      "To meet a friend",
-      "To work on a computer",
-      "To purchase coffee beans"
-    ],
-    "answer": 0
-  }
-];
-const readingPassage = `MEMORANDUM
-
-Date: December 5, 2026
-To: Fitness Center Management
-From: Operations Team
-
-According to the automated access logs for Saturday, December 5, 2026, member turnout at the center peaked during the early morning hours. A significant number of members arrived around 6:30 a.m. to <span class="highlight">commence</span> their weekend routines. Data indicates that early attendees generally spent approximately sixty minutes participating in physical <span class="highlight">exertion</span>, including weight training and cardio exercises.
-
-The decision by many members to visit early appears to correlate with lower <span class="highlight">occupancy</span> levels, which allowed for uninterrupted access to equipment. Additionally, local businesses near the facility reported an increase in morning foot traffic, particularly cafes serving breakfast items. Overall, maintaining early operating hours continues to be a <span class="highlight">vital</span> service for members seeking to <span class="highlight">boost</span> their energy levels before engaging in leisure activities for the rest of the weekend.`;
-
-const readingQuestions = [
-  {
-    "q": "What is the main topic of the memorandum?",
-    "choices": [
-      "An analysis of morning gym facility usage",
-      "A proposal to increase membership fees",
-      "A schedule for upcoming fitness classes",
-      "A repair announcement for exercise equipment"
-    ],
-    "answer": 0
-  },
-  {
-    "q": "What time did many members arrive at the fitness center on December 5?",
-    "choices": [
-      "Around 6:30 a.m.",
-      "Around 8:00 a.m.",
-      "Around 12:00 p.m.",
-      "Around 6:30 p.m."
-    ],
-    "answer": 0
-  },
-  {
-    "q": "According to the passage, why did members prefer visiting early?",
-    "choices": [
-      "Because occupancy levels were lower",
-      "Because membership rates were discounted",
-      "Because personal trainers were free",
-      "Because the facility was closing early"
-    ],
-    "answer": 0
-  },
-  {
-    "q": "What benefit did nearby local businesses experience?",
-    "choices": [
-      "An increase in morning foot traffic",
-      "Free advertising from the fitness center",
-      "More parking spaces for customers",
-      "Higher sales of sports apparel"
-    ],
-    "answer": 0
-  },
-  {
-    "q": "The word 'commence' in paragraph 1 is closest in meaning to:",
-    "choices": [
-      "begin",
-      "finish",
-      "delay",
-      "cancel"
+      "In the subsequent quarterly meeting",
+      "At the end of the current week",
+      "During the next annual convention",
+      "By the end of December 2026"
     ],
     "answer": 0
   }
 ];
 const speakingExercises = [
   {
-    "target": "I got up at 6:30 a.m. on Saturday morning.",
-    "hint": "私は土曜日の朝6時半に起きました。",
-    "focus": "時刻の前に at、曜日の前に on を正しく使う練習。"
+    "target": "I woke up at 6:00 a.m. at my hotel in Takayama.",
+    "hint": "私は高山のホテルで午前6時に目を覚ましました。",
+    "focus": "時刻の「at」と場所の「at/in」の前置詞の使い分け"
   },
   {
-    "target": "After stretching for a few minutes, I went to the gym.",
-    "hint": "数分間ストレッチをした後、ジムに行きました。",
-    "focus": "go to the gym のように場所へ向かう前置詞 to と冠詞 the の発音。"
+    "target": "The morning air in the mountains was very crisp and clear.",
+    "hint": "山々の朝の空気はとても爽やかで澄んでいました。",
+    "focus": "「crisp and clear（爽やかで澄んだ）」という形容詞表現"
   },
   {
-    "target": "The gym was not very crowded early in the morning.",
-    "hint": "朝早い時間帯だったので、ジムはそれほど混雑していませんでした。",
-    "focus": "crowded（混雑した）の発音と early in the morning の表現。"
+    "target": "I enjoyed a traditional breakfast served in the dining area.",
+    "hint": "食堂で提供された伝統的な朝食を楽しみました。",
+    "focus": "過去分詞「served（提供された）」による後置修飾"
   },
   {
-    "target": "I completed my usual workout routine for about an hour.",
-    "hint": "約1時間、いつものトレーニングメニューをこなしました。",
-    "focus": "workout routine の自然な発音と時間の長さを表す for about an hour。"
+    "target": "After eating, I checked out of the hotel around 7:30 a.m.",
+    "hint": "食事が終わった後、午前7時半ごろにホテルをチェックアウトしました。",
+    "focus": "「check out of ~（〜をチェックアウトする）」の句動詞"
   },
   {
-    "target": "Exercising early helped me feel refreshed and energized for the weekend.",
-    "hint": "早めに運動したおかげで、週末に向けてリフレッシュし活力が湧きました。",
-    "focus": "動名詞 Exercising を主語にした文構造と refreshed / energized の形容詞表現。"
+    "target": "I walked toward the famous Miyagawa Morning Market nearby.",
+    "hint": "近くにある有名な宮川朝市に向かって歩きました。",
+    "focus": "方向を表す「toward」と位置を表す「nearby」"
   },
   {
-    "target": "On my way back home, I stopped at a local cafe to buy breakfast.",
-    "hint": "家に戻る途中で、朝食を買うために地元のカフェに立ち寄りました。",
-    "focus": "On my way back home（帰宅途中で）や stop at（〜に立ち寄る）のフレーズ。"
+    "target": "Browsing the local crafts and fresh produce was a delightful experience.",
+    "hint": "地元の工芸品や新鮮な農産物を見て回るのは楽しい経験でした。",
+    "focus": "動名詞「Browsing...」を主語にした文構造"
   },
   {
-    "target": "I plan to relax and read a book for the rest of the day.",
-    "hint": "一日の残りの時間は、ゆっくりリラックスして本を読む予定です。",
-    "focus": "plan to + 動詞の原形、および for the rest of the day の表現。"
+    "target": "It turned out to be a perfect start to my sightseeing trip.",
+    "hint": "観光旅行の素晴らしいスタートとなりました。",
+    "focus": "「turn out to be ~（結果的に〜となる）」の表現"
   }
 ];
 // ==================== STATE ====================
