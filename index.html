@@ -211,12 +211,12 @@ body {
 
 <div class="header">
   <h1>English Diary Trainer</h1>
-  <div class="date-badge">Dec 10, 2026</div>
+  <div class="date-badge">Dec 13, 2026</div>
 </div>
 
 <div class="diary-original">
   <div class="label">TODAY'S DIARY</div>
-  I got up at 0700 at the hotel in Toyama.
+  I got up at 0730.
 </div>
 
 <div class="tabs">
@@ -242,14 +242,14 @@ body {
 
 <script>
 // ==================== DATA ====================
-const diaryOriginal = "I got up at 0700 at the hotel in Toyama.";;;;;;;;;;;;;;;;;;;;;;;;;;
+const diaryOriginal = "I got up at 0730.";;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-const diaryCorrected = "I woke up at 7:00 a.m. at a hotel in Toyama. I opened the window to see a nice view of the city. After getting ready, I enjoyed a quick breakfast in the dining area. I checked out of the hotel at around 8:30 a.m. Then, I walked to Toyama Station to catch my morning train. It was quite cold outside, but the winter air was refreshing. I felt well-rested and prepared for my schedule for the day.";;;;;;;;;;;;;;;;;;;;;;;;;;
+const diaryCorrected = "I woke up at 7:30 a.m. on Sunday morning. Since the weather was chilly, I decided to make a hot cup of coffee. I spent two hours studying TOEIC grammar and vocabulary. In the afternoon, I went shopping at a nearby supermarket to buy groceries. I bought fresh vegetables and meat to prepare meals for the upcoming week. After returning home, I cooked a delicious dinner and watched a movie. It was a peaceful day, and I feel fully prepared for work tomorrow.";;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 const vocabQuestions = [
   {
-    "q": "英語の日記で時刻を表す際、「0700」のような表記は軍事用語（ミリタリータイム）以外では不自然です。一般的な時間の表記として最も適切なものを選びなさい。",
-    "sentence": "I woke up _____ 7:00 a.m. at a hotel.",
+    "q": "時刻を表す適切な前置詞を選ぶ問題です。",
+    "sentence": "I woke up _____ 7:30 a.m. on Sunday morning.",
     "choices": [
       "at",
       "on",
@@ -257,239 +257,239 @@ const vocabQuestions = [
       "for"
     ],
     "answer": 0,
-    "explain": "特定の時刻の前には前置詞「at」を使用します。「0700」ではなく「7:00 a.m.」や「7:00 in the morning」と表記するのが一般的です。"
+    "explain": "特定の時刻を表すときは前置詞 at を使用します。また、日記で時刻を書く際は「0730」のような数字のみではなく「7:30 a.m.」と表記するのが自然です。"
   },
   {
-    "q": "「～にあるホテル」のように都市名と合わせて場所を指定する際、都市の前に置く適切な前置詞を選びなさい。",
-    "sentence": "I stayed at a comfortable hotel _____ Toyama.",
+    "q": "理由を表す適切な接続詞を選ぶ問題です。",
+    "sentence": "_____ the weather was chilly, I decided to make a hot cup of coffee.",
     "choices": [
-      "in",
-      "at",
-      "on",
-      "to"
+      "Because of",
+      "Since",
+      "Despite",
+      "Due to"
     ],
-    "answer": 0,
-    "explain": "都市や国などの広い地域を表す名詞の前には前置詞「in」を使います。「in Toyama」が正解です。"
+    "answer": 1,
+    "explain": "空欄の後ろに「主語＋動詞」の節（the weather was chilly）が続いているため、接続詞の Since（〜なので）が適切です。Because of や Due to の後ろには名詞（句）がきます。"
   },
   {
-    "q": "「ホテルに泊まる」という意味で使われる最も一般的な動詞の表現を選びなさい。",
-    "sentence": "I _____ at a hotel in Toyama yesterday.",
+    "q": "「spend + 時間 + V-ing」の文型に関する問題です。",
+    "sentence": "I spent two hours _____ TOEIC grammar and vocabulary.",
     "choices": [
-      "stayed",
-      "lived",
-      "stopped",
-      "rested"
+      "study",
+      "studied",
+      "studying",
+      "to study"
     ],
-    "answer": 0,
-    "explain": "一時的な宿泊を表す場合は「stay at a hotel」を使います。「live」は長期間居住する場合に使います。"
+    "answer": 2,
+    "explain": "spend + [時間] + V-ing で「〜するのに時間を費やす」という意味になります。動名詞 studying を選びます。"
   },
   {
-    "q": "日記の文脈で初めて言及するホテルについて「あるホテル」と表現する場合に適切な冠詞を選びなさい。",
-    "sentence": "I got up early at _____ hotel in Toyama.",
+    "q": "期間を表す前置詞の使い分け問題です。",
+    "sentence": "I stayed at home and studied _____ two hours.",
     "choices": [
-      "a",
-      "the",
-      "an",
-      "some"
+      "during",
+      "for",
+      "while",
+      "since"
     ],
-    "answer": 0,
-    "explain": "聞き手や読み手にとって特定されていない不特定の1つのホテルを指すため、不定冠詞「a」を用います。"
+    "answer": 1,
+    "explain": "「2時間」のように具体的な数値を伴う期間を表す場合は for を使います。during の後ろには特定のイベントや期間を表す名詞（the summer など）がきます。"
   },
   {
-    "q": "「目を覚ます」という意味を持つ動詞句を選びなさい。",
-    "sentence": "I _____ up at 7:00 a.m. this morning.",
+    "q": "目的を表す to 不定詞の用法に関する問題です。",
+    "sentence": "In the afternoon, I went to the supermarket _____ groceries.",
     "choices": [
-      "woke",
-      "rose",
-      "stood",
-      "raised"
+      "for buy",
+      "to buy",
+      "buying",
+      "bought"
     ],
-    "answer": 0,
-    "explain": "「wake up」は「目を覚ます」を意味し、過去形は「woke up」です。「get up」は「ベッドから起き上がる」動作を指します。"
+    "answer": 1,
+    "explain": "「買物をするために」という目的を表すには to + 動詞の原形（to buy）を用います。"
   },
   {
-    "q": "「木曜日に」のように特定の曜日を表す際に適切な前置詞を選びなさい。",
-    "sentence": "The diary entry was written _____ Thursday, December 10.",
+    "q": "「これから来る・次の」を意味する適切な形容詞を選ぶ問題です。",
+    "sentence": "I bought fresh vegetables to prepare meals for the _____ week.",
     "choices": [
-      "on",
-      "in",
-      "at",
-      "by"
+      "upcoming",
+      "ago",
+      "last",
+      "past"
     ],
     "answer": 0,
-    "explain": "日付や曜日などの特定の「日」を表すときは前置詞「on」を使います。"
+    "explain": "「今週の・来週の・これから来る」という意味では upcoming や coming が使われます。"
   },
   {
-    "q": "「ホテルをチェックアウトする」を表す正しい熟語を選びなさい。",
-    "sentence": "I checked _____ the hotel at 8:30 a.m.",
+    "q": "前置詞の直後に置く動詞の形を問う問題です。",
+    "sentence": "After _____ home, I cooked a delicious dinner.",
     "choices": [
-      "out of",
-      "off from",
-      "away in",
-      "back to"
+      "return",
+      "returned",
+      "returning",
+      "to return"
     ],
-    "answer": 0,
-    "explain": "ホテルなどの宿泊施設を退去する際は「check out of + 施設」という表現を使用します。"
+    "answer": 2,
+    "explain": "前置詞 After の直後には動名詞（returning）を置くのが文法的に正しい形です。"
   },
   {
-    "q": "「〜へ向かう」という意味の動詞を選びなさい。",
-    "sentence": "After leaving the hotel, I _____ to the station.",
+    "q": "「〜の準備ができている」を表す熟語の前置詞を問う問題です。",
+    "sentence": "I feel fully prepared _____ work tomorrow.",
     "choices": [
-      "headed",
-      "arrived",
-      "reached",
-      "entered"
+      "with",
+      "for",
+      "to",
+      "at"
     ],
-    "answer": 0,
-    "explain": "「head to [toward] ...」で「…に向かう」という意味になります。「arrive at/in」や「reach」とは文法的な使い方が異なります。"
+    "answer": 1,
+    "explain": "be/feel prepared for ~ で「〜の準備ができている」という意味になります。"
   }
 ];
 const listeningQuestions = [
   {
-    "text": "I woke up at 7:00 a.m. at a hotel in Toyama.",
-    "q": "Where did the speaker wake up?",
+    "text": "I woke up at 7:30 a.m. on Sunday morning.",
+    "q": "What time did the writer wake up?",
     "choices": [
-      "At a hotel in Toyama",
-      "At home in Toyama",
-      "On a train to Toyama",
-      "At an office in Toyama"
+      "At 6:30 a.m.",
+      "At 7:00 a.m.",
+      "At 7:30 a.m.",
+      "At 8:00 a.m."
     ],
-    "answer": 0
+    "answer": 2
   },
   {
-    "text": "After getting ready, I enjoyed a quick breakfast in the dining area.",
-    "q": "What did the speaker do after getting ready?",
+    "text": "I spent two hours studying TOEIC grammar and vocabulary.",
+    "q": "How long did the writer study for the TOEIC test?",
     "choices": [
-      "Ate breakfast in the dining area",
-      "Left the hotel immediately",
-      "Called a taxi to the station",
-      "Met a business colleague"
+      "One hour",
+      "Two hours",
+      "Three hours",
+      "Four hours"
     ],
-    "answer": 0
+    "answer": 1
   },
   {
-    "text": "I checked out of the hotel at around 8:30 a.m.",
-    "q": "At what time did the speaker check out of the hotel?",
+    "text": "In the afternoon, I went shopping at a nearby supermarket to buy groceries.",
+    "q": "Where did the writer go in the afternoon?",
     "choices": [
-      "Around 8:30 a.m.",
-      "Around 7:00 a.m.",
-      "Around 9:00 a.m.",
-      "Around 8:00 a.m."
+      "To a library",
+      "To a supermarket",
+      "To a coffee shop",
+      "To a bookstore"
     ],
-    "answer": 0
+    "answer": 1
   },
   {
-    "text": "Then, I walked to Toyama Station to catch my morning train.",
-    "q": "How did the speaker get to Toyama Station?",
+    "text": "I bought fresh vegetables and meat to prepare meals for the upcoming week.",
+    "q": "Why did the writer buy food at the store?",
     "choices": [
-      "On foot",
-      "By bus",
-      "By taxi",
-      "By car"
+      "To host a weekend party",
+      "To prepare meals for the upcoming week",
+      "To sell them to neighbors",
+      "To cook for a picnic"
     ],
-    "answer": 0
+    "answer": 1
   },
   {
-    "text": "It was quite cold outside, but the winter air was refreshing.",
-    "q": "How did the speaker describe the weather condition outside?",
+    "text": "After returning home, I cooked a delicious dinner and watched a movie.",
+    "q": "What did the writer do after cooking dinner?",
     "choices": [
-      "Cold but refreshing",
-      "Warm and sunny",
-      "Rainy and windy",
-      "Snowy and foggy"
+      "Read a book",
+      "Cleaned the house",
+      "Watched a movie",
+      "Studied TOEIC"
     ],
-    "answer": 0
+    "answer": 2
   }
 ];
-const readingPassage = `MEMORANDUM<br><br><b>TO:</b> Management Team<br><b>FROM:</b> Business Travel Division<br><b>DATE:</b> December 10, 2026<br><b>SUBJECT:</b> Business Trip Report - Toyama Visit<br><br>This report outlines the itinerary and activities for the business trip to Toyama on Thursday, December 10, 2026. The representative arrived in Toyama the previous evening and <span class="highlight">stayed</span> at a local hotel in the downtown area. The day commenced early, with the representative <span class="highlight">waking up</span> at 7:00 a.m. to prepare for a series of client meetings. Following a brief breakfast on-site, official <span class="highlight">checkout</span> procedures were completed at approximately 8:30 a.m.<br><br>The representative then proceeded to Toyama Station to access regional transportation for scheduled site visits. Despite the <span class="highlight">chilly</span> morning weather, all morning transfers proceeded according to schedule without any <span class="highlight">delays</span>. Overall, the accommodations were suitable, and the travel arrangements enabled the representative to arrive at the initial meeting venue on time. Further updates regarding client discussions will be provided in a subsequent report.`;
+const readingPassage = `This report summarizes an individual's personal schedule and activity log for Sunday, December 13, 2026. The day began at 7:30 a.m., after which the individual initiated their morning routine by preparing hot beverages to adjust to the <span class="highlight">chilly</span> weather conditions. Morning hours were dedicated to professional development, specifically <span class="highlight">allocating</span> a two-hour block to review test preparation materials focusing on grammar and business vocabulary. In the afternoon, operational efficiency was maintained through strategic domestic planning. The individual visited a local grocery store to <span class="highlight">purchase</span> essential food supplies, ensuring adequate <span class="highlight">provision</span> for the upcoming work week. Following these errands, evening activities shifted toward recovery and leisure, including meal preparation and entertainment. Overall, the structured approach to the weekend routine allowed for effective <span class="highlight">restoration</span> of energy, ensuring full readiness for the resumption of professional responsibilities on Monday. Such structured routines have proven beneficial for maintaining work-life balance and operational readiness in office environments.`;
 
 const readingQuestions = [
   {
-    "q": "What is the primary purpose of the memorandum?",
+    "q": "What is the primary purpose of the report?",
     "choices": [
-      "To summarize the initial activities of a business trip to Toyama",
-      "To request approval for upcoming travel expenses",
-      "To announce a change in meeting schedules with clients",
-      "To evaluate local hotel accommodations in Toyama"
+      "To evaluate a company's weekly sales performance",
+      "To summarize an individual's daily schedule and activities",
+      "To announce a change in office business hours",
+      "To request approval for a language training budget"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "According to the report, how was the morning period utilized?",
+    "choices": [
+      "For visiting local business partners",
+      "For participating in outdoor fitness routines",
+      "For studying language and test materials",
+      "For attending an online corporate meeting"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Why did the individual visit the local grocery store?",
+    "choices": [
+      "To buy food supplies for the upcoming week",
+      "To apply for a part-time job position",
+      "To meet with a neighborhood committee",
+      "To return defective kitchen equipment"
     ],
     "answer": 0
   },
   {
-    "q": "When did the representative complete the hotel checkout?",
+    "q": "The word \"allocating\" in paragraph 1 is closest in meaning to:",
     "choices": [
-      "Around 8:30 a.m.",
-      "At 7:00 a.m.",
-      "The previous evening",
-      "After the client meetings"
+      "setting aside",
+      "canceling",
+      "borrowing",
+      "postponing"
     ],
     "answer": 0
   },
   {
-    "q": "According to the passage, where did the representative go after leaving the hotel?",
+    "q": "What can be inferred about the individual's status for Monday?",
     "choices": [
-      "To Toyama Station",
-      "To a downtown restaurant",
-      "To the company headquarters",
-      "To a local branch office"
+      "They plan to take a sick leave from work.",
+      "They will travel abroad on business.",
+      "They are fully prepared to resume work duties.",
+      "They need to reschedule an important conference."
     ],
-    "answer": 0
-  },
-  {
-    "q": "What is indicated about the morning transportation?",
-    "choices": [
-      "It operated on schedule despite cold weather.",
-      "It was delayed due to heavy snowfall.",
-      "It was arranged by the local client.",
-      "It required a private taxi service."
-    ],
-    "answer": 0
-  },
-  {
-    "q": "What will be included in a future report?",
-    "choices": [
-      "Details about client discussions",
-      "A list of transportation receipts",
-      "Feedback on hotel dining services",
-      "A new schedule for regional site visits"
-    ],
-    "answer": 0
+    "answer": 2
   }
 ];
 const speakingExercises = [
   {
-    "target": "I woke up at 7:00 a.m. at a hotel in Toyama.",
-    "hint": "私は富山のホテルで午前7時に目を覚ましました。",
-    "focus": "時刻の前に「at」、都市の前に「in」を使う前置詞のパターンを押さえましょう。"
+    "target": "I woke up at 7:30 a.m. on Sunday morning.",
+    "hint": "私は日曜日の朝7時30分に起きました。",
+    "focus": "時刻を表す前置詞 at と時間の自然な英語表記（7:30 a.m.）の発音。"
   },
   {
-    "target": "I opened the window to see a nice view of the city.",
-    "hint": "街のよい景色を見るために窓を開けました。",
-    "focus": "目的を表す不定詞「to see」と、「a view of ~（〜の景色）」の組み合わせを意識しましょう。"
+    "target": "Since the weather was chilly, I decided to make a hot cup of coffee.",
+    "hint": "肌寒かったので、温かいコーヒーを淹れることにしました。",
+    "focus": "理由を表す接続詞 Since の使い方と decide to + 動詞の原形。"
   },
   {
-    "target": "After getting ready, I enjoyed a quick breakfast in the dining area.",
-    "hint": "身支度を整えた後、ダイニングエリアで手短に朝食を楽しみました。",
-    "focus": "「前置詞 after + 動名詞 getting ready」の文法構造をスムーズに発声しましょう。"
+    "target": "I spent two hours studying TOEIC grammar and vocabulary.",
+    "hint": "TOEICの文法と語彙の勉強に2時間を費やしました。",
+    "focus": "spend + 時間 + -ing（〜するのに時間を過ごす）の文型。"
   },
   {
-    "target": "I checked out of the hotel at around 8:30 a.m.",
-    "hint": "午前8時半ごろにホテルをチェックアウトしました。",
-    "focus": "「check out of ~（〜をチェックアウトする）」の句動詞のつながりを滑らかに音読しましょう。"
+    "target": "In the afternoon, I went shopping at a nearby supermarket to buy groceries.",
+    "hint": "午後は、食料品を買うために近くのスーパーへ買い物に行きました。",
+    "focus": "目的を表す to 不定詞（to buy）と nearby（近くの）の使い方。"
   },
   {
-    "target": "Then, I walked to Toyama Station to catch my morning train.",
-    "hint": "それから、朝の電車に乗るために富山駅まで歩きました。",
-    "focus": "目的を表す「to catch ...（〜に乗るために）」の表現を練習しましょう。"
+    "target": "I bought fresh vegetables and meat to prepare meals for the upcoming week.",
+    "hint": "来週の食事の準備をするために、新鮮な野菜と肉を買いました。",
+    "focus": "upcoming week（これからの1週間・来週）という表現。"
   },
   {
-    "target": "It was quite cold outside, but the winter air was refreshing.",
-    "hint": "外はとても寒かったですが、冬の空気はすがすがしかったです。",
-    "focus": "天候・気温を表す「It was cold」と対比の接続詞「but」の使い方を確認しましょう。"
+    "target": "After returning home, I cooked a delicious dinner and watched a movie.",
+    "hint": "家に帰った後、美味しい夕食を作り、映画を観ました。",
+    "focus": "前置詞 After の後に動名詞（returning）を置く構文。"
   },
   {
-    "target": "I felt well-rested and prepared for my schedule for the day.",
-    "hint": "しっかり休息が取れていると感じ、その日の予定への準備が整いました。",
-    "focus": "「feel + 形容詞（well-rested / prepared）」で主語の状態を表す形に慣れましょう。"
+    "target": "It was a peaceful day, and I feel fully prepared for work tomorrow.",
+    "hint": "穏やかな一日で、明日の仕事に向けてすっかり準備が整いました。",
+    "focus": "be prepared for ~（〜への準備ができている）の熟語表現。"
   }
 ];
 // ==================== STATE ====================
