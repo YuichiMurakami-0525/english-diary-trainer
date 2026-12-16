@@ -211,12 +211,12 @@ body {
 
 <div class="header">
   <h1>English Diary Trainer</h1>
-  <div class="date-badge">Dec 13, 2026</div>
+  <div class="date-badge">Dec 17, 2026</div>
 </div>
 
 <div class="diary-original">
   <div class="label">TODAY'S DIARY</div>
-  I got up at 0730.
+  I got up at 0700 then went to office on foot.
 </div>
 
 <div class="tabs">
@@ -242,14 +242,14 @@ body {
 
 <script>
 // ==================== DATA ====================
-const diaryOriginal = "I got up at 0730.";;;;;;;;;;;;;;;;;;;;;;;;;;;
+const diaryOriginal = "I got up at 0700 then went to office on foot.";;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-const diaryCorrected = "I woke up at 7:30 a.m. on Sunday morning. Since the weather was chilly, I decided to make a hot cup of coffee. I spent two hours studying TOEIC grammar and vocabulary. In the afternoon, I went shopping at a nearby supermarket to buy groceries. I bought fresh vegetables and meat to prepare meals for the upcoming week. After returning home, I cooked a delicious dinner and watched a movie. It was a peaceful day, and I feel fully prepared for work tomorrow.";;;;;;;;;;;;;;;;;;;;;;;;;;;
+const diaryCorrected = "I got up at 7:00 a.m. today. I had a light breakfast and got ready for work. After that, I went to the office on foot. Walking in the morning air helped me feel refreshed. I reached my desk around 8:00 a.m. and checked my emails. I spent the rest of the day working on an upcoming project. I left the office on time and enjoyed a pleasant walk back home.";;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 const vocabQuestions = [
   {
     "q": "時刻を表す適切な前置詞を選ぶ問題です。",
-    "sentence": "I woke up _____ 7:30 a.m. on Sunday morning.",
+    "sentence": "I usually get up _____ 7:00 a.m. every morning.",
     "choices": [
       "at",
       "on",
@@ -257,239 +257,249 @@ const vocabQuestions = [
       "for"
     ],
     "answer": 0,
-    "explain": "特定の時刻を表すときは前置詞 at を使用します。また、日記で時刻を書く際は「0730」のような数字のみではなく「7:30 a.m.」と表記するのが自然です。"
+    "explain": "特定の時刻の前には前置詞「at」を用います。日には「on」、月や年には「in」を使います。"
   },
   {
-    "q": "理由を表す適切な接続詞を選ぶ問題です。",
-    "sentence": "_____ the weather was chilly, I decided to make a hot cup of coffee.",
+    "q": "「職場・会社へ行く」を表す適切な冠詞を選ぶ問題です。",
+    "sentence": "He walked to _____ office instead of taking the bus.",
     "choices": [
-      "Because of",
-      "Since",
-      "Despite",
-      "Due to"
-    ],
-    "answer": 1,
-    "explain": "空欄の後ろに「主語＋動詞」の節（the weather was chilly）が続いているため、接続詞の Since（〜なので）が適切です。Because of や Due to の後ろには名詞（句）がきます。"
-  },
-  {
-    "q": "「spend + 時間 + V-ing」の文型に関する問題です。",
-    "sentence": "I spent two hours _____ TOEIC grammar and vocabulary.",
-    "choices": [
-      "study",
-      "studied",
-      "studying",
-      "to study"
-    ],
-    "answer": 2,
-    "explain": "spend + [時間] + V-ing で「〜するのに時間を費やす」という意味になります。動名詞 studying を選びます。"
-  },
-  {
-    "q": "期間を表す前置詞の使い分け問題です。",
-    "sentence": "I stayed at home and studied _____ two hours.",
-    "choices": [
-      "during",
-      "for",
-      "while",
-      "since"
-    ],
-    "answer": 1,
-    "explain": "「2時間」のように具体的な数値を伴う期間を表す場合は for を使います。during の後ろには特定のイベントや期間を表す名詞（the summer など）がきます。"
-  },
-  {
-    "q": "目的を表す to 不定詞の用法に関する問題です。",
-    "sentence": "In the afternoon, I went to the supermarket _____ groceries.",
-    "choices": [
-      "for buy",
-      "to buy",
-      "buying",
-      "bought"
-    ],
-    "answer": 1,
-    "explain": "「買物をするために」という目的を表すには to + 動詞の原形（to buy）を用います。"
-  },
-  {
-    "q": "「これから来る・次の」を意味する適切な形容詞を選ぶ問題です。",
-    "sentence": "I bought fresh vegetables to prepare meals for the _____ week.",
-    "choices": [
-      "upcoming",
-      "ago",
-      "last",
-      "past"
+      "the",
+      "a",
+      "an",
+      "—"
     ],
     "answer": 0,
-    "explain": "「今週の・来週の・これから来る」という意味では upcoming や coming が使われます。"
+    "explain": "特定の本社・オフィスを指す場合は定冠詞「the」を付けて「go to the office」と表現します。"
   },
   {
-    "q": "前置詞の直後に置く動詞の形を問う問題です。",
-    "sentence": "After _____ home, I cooked a delicious dinner.",
+    "q": "「徒歩で」を意味する前置詞を選ぶ問題です。",
+    "sentence": "She decided to go to work _____ foot to get some exercise.",
     "choices": [
-      "return",
-      "returned",
-      "returning",
-      "to return"
-    ],
-    "answer": 2,
-    "explain": "前置詞 After の直後には動名詞（returning）を置くのが文法的に正しい形です。"
-  },
-  {
-    "q": "「〜の準備ができている」を表す熟語の前置詞を問う問題です。",
-    "sentence": "I feel fully prepared _____ work tomorrow.",
-    "choices": [
+      "on",
+      "by",
       "with",
-      "for",
-      "to",
-      "at"
+      "in"
     ],
-    "answer": 1,
-    "explain": "be/feel prepared for ~ で「〜の準備ができている」という意味になります。"
+    "answer": 0,
+    "explain": "「徒歩で」は「on foot」という決まり文句を使います。乗り物の場合は「by bus」「by train」となります。"
+  },
+  {
+    "q": "「起きた」を意味する適切な群動詞を選ぶ問題です。",
+    "sentence": "I _____ up early this morning to prepare for the meeting.",
+    "choices": [
+      "got",
+      "stood",
+      "lifted",
+      "raised"
+    ],
+    "answer": 0,
+    "explain": "「（ベッドから）起きる」は「get up」を使います。「wake up」は「目が覚める」を意味します。"
+  },
+  {
+    "q": "過去の行動を表す不規則動詞の過去形を選ぶ問題です。",
+    "sentence": "Yesterday, she _____ to the branch office to hand in the report.",
+    "choices": [
+      "went",
+      "go",
+      "gone",
+      "going"
+    ],
+    "answer": 0,
+    "explain": "過去の具体的な動作を表すため、go の過去形である「went」が正解です。"
+  },
+  {
+    "q": "「その後・それから」を意味する適切な接続詞/副詞表現を選ぶ問題です。",
+    "sentence": "I finished my breakfast, and _____ I walked to the station.",
+    "choices": [
+      "then",
+      "since",
+      "while",
+      "during"
+    ],
+    "answer": 0,
+    "explain": "順序を表して「それから・その後」と言う場合は「and then」や「then」を用います。"
+  },
+  {
+    "q": "「通勤する」を意味する動詞を選ぶ問題です。",
+    "sentence": "Many employees _____ to work by train every day.",
+    "choices": [
+      "commute",
+      "conduct",
+      "combine",
+      "contact"
+    ],
+    "answer": 0,
+    "explain": "「通勤する」は「commute」という動詞が適切です。「walk to work」や「commute to work」と表現します。"
+  },
+  {
+    "q": "日付を表す前置詞を選ぶ問題です。",
+    "sentence": "The diary entry was written _____ Thursday, December 17.",
+    "choices": [
+      "on",
+      "at",
+      "in",
+      "by"
+    ],
+    "answer": 0,
+    "explain": "曜日や具体的な日付の前には前置詞「on」を使用します。"
   }
 ];
 const listeningQuestions = [
   {
-    "text": "I woke up at 7:30 a.m. on Sunday morning.",
-    "q": "What time did the writer wake up?",
+    "text": "I got up at 7:00 a.m. today.",
+    "q": "What time did the speaker get up?",
     "choices": [
-      "At 6:30 a.m.",
       "At 7:00 a.m.",
-      "At 7:30 a.m.",
-      "At 8:00 a.m."
+      "At 6:30 a.m.",
+      "At 8:00 a.m.",
+      "At 7:30 a.m."
     ],
-    "answer": 2
+    "answer": 0
   },
   {
-    "text": "I spent two hours studying TOEIC grammar and vocabulary.",
-    "q": "How long did the writer study for the TOEIC test?",
+    "text": "After that, I went to the office on foot.",
+    "q": "How did the speaker go to the office?",
     "choices": [
-      "One hour",
-      "Two hours",
-      "Three hours",
-      "Four hours"
+      "By walking",
+      "By bus",
+      "By train",
+      "By car"
     ],
-    "answer": 1
+    "answer": 0
   },
   {
-    "text": "In the afternoon, I went shopping at a nearby supermarket to buy groceries.",
-    "q": "Where did the writer go in the afternoon?",
+    "text": "Walking in the morning air helped me feel refreshed.",
+    "q": "How did the speaker feel while walking?",
     "choices": [
-      "To a library",
-      "To a supermarket",
-      "To a coffee shop",
-      "To a bookstore"
+      "Refreshed",
+      "Tired",
+      "Anxious",
+      "Cold"
     ],
-    "answer": 1
+    "answer": 0
   },
   {
-    "text": "I bought fresh vegetables and meat to prepare meals for the upcoming week.",
-    "q": "Why did the writer buy food at the store?",
+    "text": "I reached my desk around 8:00 a.m. and checked my emails.",
+    "q": "What was the first thing the speaker did upon reaching the desk?",
     "choices": [
-      "To host a weekend party",
-      "To prepare meals for the upcoming week",
-      "To sell them to neighbors",
-      "To cook for a picnic"
+      "Checked emails",
+      "Attended a meeting",
+      "Ate breakfast",
+      "Made a phone call"
     ],
-    "answer": 1
+    "answer": 0
   },
   {
-    "text": "After returning home, I cooked a delicious dinner and watched a movie.",
-    "q": "What did the writer do after cooking dinner?",
+    "text": "I spent the rest of the day working on an upcoming project.",
+    "q": "What did the speaker do for most of the day?",
     "choices": [
-      "Read a book",
-      "Cleaned the house",
-      "Watched a movie",
-      "Studied TOEIC"
+      "Worked on a project",
+      "Visited clients",
+      "Organized files",
+      "Traveled abroad"
     ],
-    "answer": 2
+    "answer": 0
   }
 ];
-const readingPassage = `This report summarizes an individual's personal schedule and activity log for Sunday, December 13, 2026. The day began at 7:30 a.m., after which the individual initiated their morning routine by preparing hot beverages to adjust to the <span class="highlight">chilly</span> weather conditions. Morning hours were dedicated to professional development, specifically <span class="highlight">allocating</span> a two-hour block to review test preparation materials focusing on grammar and business vocabulary. In the afternoon, operational efficiency was maintained through strategic domestic planning. The individual visited a local grocery store to <span class="highlight">purchase</span> essential food supplies, ensuring adequate <span class="highlight">provision</span> for the upcoming work week. Following these errands, evening activities shifted toward recovery and leisure, including meal preparation and entertainment. Overall, the structured approach to the weekend routine allowed for effective <span class="highlight">restoration</span> of energy, ensuring full readiness for the resumption of professional responsibilities on Monday. Such structured routines have proven beneficial for maintaining work-life balance and operational readiness in office environments.`;
+const readingPassage = `MEMORANDUM
+To: All Department Heads
+From: Operations Management
+Date: December 17, 2026
+Subject: Employee Sustainable Commute Initiative Summary
+
+This report evaluates the daily <span class="highlight">commute</span> patterns of staff members following the launch of our eco-friendly workplace program. On Thursday, December 17, 2026, employee activity logs indicated a significant increase in staff walking or cycling to work instead of driving.
+
+According to the morning records, several team members arrived at approximately 8:00 a.m. after completing their morning routine and commuting on foot. Participants noted that walking improved their mental alertness and overall <span class="highlight">productivity</span> throughout the business day. Furthermore, management observed that employees who walked to the facility reported higher energy levels during early morning presentations.
+
+The management team is pleased with the initial results of this <span class="highlight">initiative</span>. We will continue to encourage staff to adopt healthy commuting habits by offering additional incentives next quarter. Please distribute this information to your team members and submit your department's feedback by the end of the week to assist in future planning.`;
 
 const readingQuestions = [
   {
-    "q": "What is the primary purpose of the report?",
+    "q": "What is the main purpose of the memorandum?",
     "choices": [
-      "To evaluate a company's weekly sales performance",
-      "To summarize an individual's daily schedule and activities",
-      "To announce a change in office business hours",
-      "To request approval for a language training budget"
-    ],
-    "answer": 1
-  },
-  {
-    "q": "According to the report, how was the morning period utilized?",
-    "choices": [
-      "For visiting local business partners",
-      "For participating in outdoor fitness routines",
-      "For studying language and test materials",
-      "For attending an online corporate meeting"
-    ],
-    "answer": 2
-  },
-  {
-    "q": "Why did the individual visit the local grocery store?",
-    "choices": [
-      "To buy food supplies for the upcoming week",
-      "To apply for a part-time job position",
-      "To meet with a neighborhood committee",
-      "To return defective kitchen equipment"
+      "To summarize the results of a green commuting initiative",
+      "To announce a change in office working hours",
+      "To request approval for a new parking facility",
+      "To invite staff members to a morning meeting"
     ],
     "answer": 0
   },
   {
-    "q": "The word \"allocating\" in paragraph 1 is closest in meaning to:",
+    "q": "What did the activity logs show on December 17, 2026?",
     "choices": [
-      "setting aside",
-      "canceling",
-      "borrowing",
-      "postponing"
+      "More employees walked or cycled to work.",
+      "Fewer staff members completed their morning routines.",
+      "Train delays affected morning attendance.",
+      "Most employees arrived after 9:00 a.m."
     ],
     "answer": 0
   },
   {
-    "q": "What can be inferred about the individual's status for Monday?",
+    "q": "According to the passage, what benefit did walking to work provide?",
     "choices": [
-      "They plan to take a sick leave from work.",
-      "They will travel abroad on business.",
-      "They are fully prepared to resume work duties.",
-      "They need to reschedule an important conference."
+      "Improved mental alertness and overall productivity",
+      "Reduced commuting expenses for the company",
+      "Shorter working hours for participants",
+      "Free breakfast vouchers from management"
     ],
-    "answer": 2
+    "answer": 0
+  },
+  {
+    "q": "What does management plan to do next quarter?",
+    "choices": [
+      "Offer additional incentives to support healthy commute habits",
+      "Mandate cycling for all department heads",
+      "Close the parking lot permanently",
+      "Reduce employee salary deductions"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "What are department heads asked to do by the end of the week?",
+    "choices": [
+      "Submit feedback from their departments",
+      "Purchase new bicycles for their teams",
+      "Revise the company commuting policy",
+      "Log their personal travel times"
+    ],
+    "answer": 0
   }
 ];
 const speakingExercises = [
   {
-    "target": "I woke up at 7:30 a.m. on Sunday morning.",
-    "hint": "私は日曜日の朝7時30分に起きました。",
-    "focus": "時刻を表す前置詞 at と時間の自然な英語表記（7:30 a.m.）の発音。"
+    "target": "I got up at 7:00 a.m. today.",
+    "hint": "私は今日、午前7時に起きました。",
+    "focus": "時刻の前に置く前置詞「at」と、起床を表す「get up」の過去形「got up」の発音。"
   },
   {
-    "target": "Since the weather was chilly, I decided to make a hot cup of coffee.",
-    "hint": "肌寒かったので、温かいコーヒーを淹れることにしました。",
-    "focus": "理由を表す接続詞 Since の使い方と decide to + 動詞の原形。"
+    "target": "I had a light breakfast and got ready for work.",
+    "hint": "軽めの朝食をとって、仕事の準備をしました。",
+    "focus": "「have a light breakfast（軽い朝食をとる）」と「get ready for ~（〜の準備をする）」の連語の確認。"
   },
   {
-    "target": "I spent two hours studying TOEIC grammar and vocabulary.",
-    "hint": "TOEICの文法と語彙の勉強に2時間を費やしました。",
-    "focus": "spend + 時間 + -ing（〜するのに時間を過ごす）の文型。"
+    "target": "After that, I went to the office on foot.",
+    "hint": "その後、徒歩でオフィスへ行きました。",
+    "focus": "「on foot（徒歩で）」の表現と、定冠詞「the office」の発音・リズム。"
   },
   {
-    "target": "In the afternoon, I went shopping at a nearby supermarket to buy groceries.",
-    "hint": "午後は、食料品を買うために近くのスーパーへ買い物に行きました。",
-    "focus": "目的を表す to 不定詞（to buy）と nearby（近くの）の使い方。"
+    "target": "Walking in the morning air helped me feel refreshed.",
+    "hint": "朝の空気の中を歩いたことで、気分がリフレッシュしました。",
+    "focus": "動名詞「Walking」を主語にし、「help + 目的語 + 原形動詞（feel）」の構文を意識する点。"
   },
   {
-    "target": "I bought fresh vegetables and meat to prepare meals for the upcoming week.",
-    "hint": "来週の食事の準備をするために、新鮮な野菜と肉を買いました。",
-    "focus": "upcoming week（これからの1週間・来週）という表現。"
+    "target": "I reached my desk around 8:00 a.m. and checked my emails.",
+    "hint": "午前8時ごろにデスクに着き、メールをチェックしました。",
+    "focus": "他動詞「reach（〜に到着する）」には前置詞が不要な点と「around（〜ごろ）」の使い方。"
   },
   {
-    "target": "After returning home, I cooked a delicious dinner and watched a movie.",
-    "hint": "家に帰った後、美味しい夕食を作り、映画を観ました。",
-    "focus": "前置詞 After の後に動名詞（returning）を置く構文。"
+    "target": "I spent the rest of the day working on an upcoming project.",
+    "hint": "一日の残りの時間は、近々のプロジェクトに取り組んで過ごしました。",
+    "focus": "「spend + 時間 + -ing（〜して時間を過ごす）」と「work on（〜に取り組む）」の組み合わせ。"
   },
   {
-    "target": "It was a peaceful day, and I feel fully prepared for work tomorrow.",
-    "hint": "穏やかな一日で、明日の仕事に向けてすっかり準備が整いました。",
-    "focus": "be prepared for ~（〜への準備ができている）の熟語表現。"
+    "target": "I left the office on time and enjoyed a pleasant walk back home.",
+    "hint": "定時に退社し、家までの心地よい歩きを楽しみました。",
+    "focus": "「on time（定時に）」と「walk back home（歩いて家へ戻る）」の自然なフレーズ。"
   }
 ];
 // ==================== STATE ====================
