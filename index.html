@@ -211,12 +211,12 @@ body {
 
 <div class="header">
   <h1>English Diary Trainer</h1>
-  <div class="date-badge">Dec 17, 2026</div>
+  <div class="date-badge">Dec 20, 2026</div>
 </div>
 
 <div class="diary-original">
   <div class="label">TODAY'S DIARY</div>
-  I got up at 0700 then went to office on foot.
+  I got up at 0700 and played Aniimo. Then I and Yuine and Kotone went to the office on foot from 1030.
 </div>
 
 <div class="tabs">
@@ -242,225 +242,215 @@ body {
 
 <script>
 // ==================== DATA ====================
-const diaryOriginal = "I got up at 0700 then went to office on foot.";;;;;;;;;;;;;;;;;;;;;;;;;;;;
+const diaryOriginal = "I got up at 0700 and played Aniimo. Then I and Yuine and Kotone went to the office on foot from 1030.";;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-const diaryCorrected = "I got up at 7:00 a.m. today. I had a light breakfast and got ready for work. After that, I went to the office on foot. Walking in the morning air helped me feel refreshed. I reached my desk around 8:00 a.m. and checked my emails. I spent the rest of the day working on an upcoming project. I left the office on time and enjoyed a pleasant walk back home.";;;;;;;;;;;;;;;;;;;;;;;;;;;;
+const diaryCorrected = "I got up at 7:00 a.m. today. After waking up, I played Aniimo for a short time. Then, Yuine, Kotone, and I prepared to leave. We decided to go to the office on foot. We set off for the office at 10:30 a.m. Walking together gave us a chance to talk. We arrived at the office around 11:00 a.m.";;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 const vocabQuestions = [
   {
-    "q": "時刻を表す適切な前置詞を選ぶ問題です。",
-    "sentence": "I usually get up _____ 7:00 a.m. every morning.",
+    "q": "特定の時刻を表す際に適した前置詞を選ぶ問題です。日記の「at 0700」を自然な英語にするための前置詞を選びましょう。",
+    "sentence": "I usually wake up _____ 7:00 a.m. on weekends.",
     "choices": [
       "at",
       "on",
       "in",
-      "for"
+      "from"
     ],
     "answer": 0,
-    "explain": "特定の時刻の前には前置詞「at」を用います。日には「on」、月や年には「in」を使います。"
+    "explain": "「7時」のような特定の時刻を表す場合、前置詞は at を使用します。from は「〜から（開始点）」を表すため、単に時刻を指す場合は at が適切です。"
   },
   {
-    "q": "「職場・会社へ行く」を表す適切な冠詞を選ぶ問題です。",
-    "sentence": "He walked to _____ office instead of taking the bus.",
+    "q": "自分と他の人を並べて主語にする際の語順に関する問題です。日記の「I and Yuine and Kotone」を正しい語順に直しましょう。",
+    "sentence": "_____ went to the office together this morning.",
     "choices": [
-      "the",
-      "a",
-      "an",
-      "—"
+      "Yuine, Kotone, and I",
+      "I, Yuine, and Kotone",
+      "Yuine and Kotone and me",
+      "Me, Yuine, and Kotone"
     ],
     "answer": 0,
-    "explain": "特定の本社・オフィスを指す場合は定冠詞「the」を付けて「go to the office」と表現します。"
+    "explain": "英語では、複数の人物を並べる際に自分（I / me）を最後に置くのが礼儀正しく自然な表現です。また、3つ以上の並列は「A, B, and C」の形をとります。"
   },
   {
-    "q": "「徒歩で」を意味する前置詞を選ぶ問題です。",
-    "sentence": "She decided to go to work _____ foot to get some exercise.",
+    "q": "「徒歩で」という手段を表す正しい前置詞を選ぶ問題です。",
+    "sentence": "They preferred to go to the office _____ foot rather than take a bus.",
     "choices": [
-      "on",
       "by",
+      "on",
       "with",
       "in"
     ],
-    "answer": 0,
-    "explain": "「徒歩で」は「on foot」という決まり文句を使います。乗り物の場合は「by bus」「by train」となります。"
+    "answer": 1,
+    "explain": "交通手段は by car, by train のように by を使いますが、「徒歩で」は慣用表現として on foot を使用します。"
   },
   {
-    "q": "「起きた」を意味する適切な群動詞を選ぶ問題です。",
-    "sentence": "I _____ up early this morning to prepare for the meeting.",
+    "q": "出発した時刻（10:30に）を表す前置詞を選ぶ問題です。日記の「from 1030」の誤りを修正します。",
+    "sentence": "We left for the destination _____ 10:30 a.m.",
+    "choices": [
+      "from",
+      "since",
+      "at",
+      "until"
+    ],
+    "answer": 2,
+    "explain": "「10時30分に出発した」という時点を示す場合、前置詞は at を用います。from 10:30 は「10時30分から（継続・開始）」の意味になるため不自然です。"
+  },
+  {
+    "q": "「起きる」を意味する句動詞を選ぶ問題です。",
+    "sentence": "I _____ up early this morning to play a video game.",
     "choices": [
       "got",
-      "stood",
-      "lifted",
-      "raised"
+      "rose",
+      "awoke",
+      "stood"
     ],
     "answer": 0,
-    "explain": "「（ベッドから）起きる」は「get up」を使います。「wake up」は「目が覚める」を意味します。"
+    "explain": "「起きた（ベッドから出た）」は got up が最も一般的です。rose や awoke は単体で用いることが多く、up と組み合わせる場合は got up が自然です。"
   },
   {
-    "q": "過去の行動を表す不規則動詞の過去形を選ぶ問題です。",
-    "sentence": "Yesterday, she _____ to the branch office to hand in the report.",
+    "q": "期間を表す前置詞の正しい選択肢を選びましょう。",
+    "sentence": "I played the mobile game _____ a short time after getting up.",
     "choices": [
-      "went",
-      "go",
-      "gone",
-      "going"
-    ],
-    "answer": 0,
-    "explain": "過去の具体的な動作を表すため、go の過去形である「went」が正解です。"
-  },
-  {
-    "q": "「その後・それから」を意味する適切な接続詞/副詞表現を選ぶ問題です。",
-    "sentence": "I finished my breakfast, and _____ I walked to the station.",
-    "choices": [
-      "then",
-      "since",
+      "during",
+      "for",
       "while",
-      "during"
+      "since"
     ],
-    "answer": 0,
-    "explain": "順序を表して「それから・その後」と言う場合は「and then」や「then」を用います。"
+    "answer": 1,
+    "explain": "「〜の間」という特定の期間の長さを表す場合、後続に数詞や short time などがくるときは for を使用します。"
   },
   {
-    "q": "「通勤する」を意味する動詞を選ぶ問題です。",
-    "sentence": "Many employees _____ to work by train every day.",
+    "q": "「〜に向けて出発する」という意味の句動詞を選ぶ問題です。",
+    "sentence": "The team _____ off for the office at 10:30 a.m.",
     "choices": [
-      "commute",
-      "conduct",
-      "combine",
-      "contact"
+      "set",
+      "went",
+      "walked",
+      "started"
     ],
     "answer": 0,
-    "explain": "「通勤する」は「commute」という動詞が適切です。「walk to work」や「commute to work」と表現します。"
+    "explain": "「（目的地に向けて）出発する」は set off (for) という熟語が使われます。set off for ... で「…に向けて出発する」の意味になります。"
   },
   {
-    "q": "日付を表す前置詞を選ぶ問題です。",
-    "sentence": "The diary entry was written _____ Thursday, December 17.",
+    "q": "「そのあとで」という出来事の順序を表すつなぎ言葉を選ぶ問題です。",
+    "sentence": "I played a game. _____, we all walked to the office.",
     "choices": [
-      "on",
-      "at",
-      "in",
-      "by"
+      "Afterward",
+      "Behind",
+      "Later than",
+      "After that time"
     ],
     "answer": 0,
-    "explain": "曜日や具体的な日付の前には前置詞「on」を使用します。"
+    "explain": "「その後、そのあと」という意味で文頭で副詞として使えるのは Afterward（または After that）です。"
   }
 ];
 const listeningQuestions = [
   {
     "text": "I got up at 7:00 a.m. today.",
-    "q": "What time did the speaker get up?",
+    "q": "What time did the speaker wake up?",
     "choices": [
       "At 7:00 a.m.",
-      "At 6:30 a.m.",
-      "At 8:00 a.m.",
-      "At 7:30 a.m."
+      "At 7:30 a.m.",
+      "At 10:00 a.m.",
+      "At 10:30 a.m."
     ],
     "answer": 0
   },
   {
-    "text": "After that, I went to the office on foot.",
-    "q": "How did the speaker go to the office?",
+    "text": "After waking up, I played Aniimo for a short time.",
+    "q": "What did the speaker do right after waking up?",
     "choices": [
-      "By walking",
-      "By bus",
-      "By train",
-      "By car"
-    ],
-    "answer": 0
-  },
-  {
-    "text": "Walking in the morning air helped me feel refreshed.",
-    "q": "How did the speaker feel while walking?",
-    "choices": [
-      "Refreshed",
-      "Tired",
-      "Anxious",
-      "Cold"
-    ],
-    "answer": 0
-  },
-  {
-    "text": "I reached my desk around 8:00 a.m. and checked my emails.",
-    "q": "What was the first thing the speaker did upon reaching the desk?",
-    "choices": [
-      "Checked emails",
-      "Attended a meeting",
       "Ate breakfast",
-      "Made a phone call"
+      "Played a game for a short time",
+      "Left for the office",
+      "Called Yuine and Kotone"
     ],
-    "answer": 0
+    "answer": 1
   },
   {
-    "text": "I spent the rest of the day working on an upcoming project.",
-    "q": "What did the speaker do for most of the day?",
+    "text": "Then, Yuine, Kotone, and I prepared to leave.",
+    "q": "Who prepared to leave together?",
     "choices": [
-      "Worked on a project",
-      "Visited clients",
-      "Organized files",
-      "Traveled abroad"
+      "Only Yuine and Kotone",
+      "The speaker and one coworker",
+      "The speaker, Yuine, and Kotone",
+      "The manager and the speaker"
     ],
-    "answer": 0
+    "answer": 2
+  },
+  {
+    "text": "We decided to go to the office on foot.",
+    "q": "How did the group decide to travel to the office?",
+    "choices": [
+      "By taking a taxi",
+      "By riding bicycles",
+      "By walking",
+      "By taking the subway"
+    ],
+    "answer": 2
+  },
+  {
+    "text": "We set off for the office at 10:30 a.m.",
+    "q": "What happened at 10:30 a.m.?",
+    "choices": [
+      "They arrived at the office.",
+      "They departed for the office.",
+      "They started playing a game.",
+      "They woke up from sleep."
+    ],
+    "answer": 1
   }
 ];
-const readingPassage = `MEMORANDUM
-To: All Department Heads
-From: Operations Management
-Date: December 17, 2026
-Subject: Employee Sustainable Commute Initiative Summary
-
-This report evaluates the daily <span class="highlight">commute</span> patterns of staff members following the launch of our eco-friendly workplace program. On Thursday, December 17, 2026, employee activity logs indicated a significant increase in staff walking or cycling to work instead of driving.
-
-According to the morning records, several team members arrived at approximately 8:00 a.m. after completing their morning routine and commuting on foot. Participants noted that walking improved their mental alertness and overall <span class="highlight">productivity</span> throughout the business day. Furthermore, management observed that employees who walked to the facility reported higher energy levels during early morning presentations.
-
-The management team is pleased with the initial results of this <span class="highlight">initiative</span>. We will continue to encourage staff to adopt healthy commuting habits by offering additional incentives next quarter. Please distribute this information to your team members and submit your department's feedback by the end of the week to assist in future planning.`;
+const readingPassage = `MEMORANDUM<br><br>To: Project Team<br>From: Site Coordinator<br>Date: Sunday, December 20, 2026<br>Subject: Morning Schedule and Office Arrival Report<br><br>This report outlines the morning <span class="highlight">activities</span> and travel details for Sunday, December 20, 2026. The coordinator initiated the day at 7:00 a.m. and spent some leisure time engaging in a personal application game called Aniimo before starting official tasks.<br><br>At approximately 10:30 a.m., the coordinator, accompanied by colleagues Yuine and Kotone, <span class="highlight">departed</span> for the workplace. In order to promote wellness and inspect the local <span class="highlight">surroundings</span>, the team chose to commute on foot rather than using public transportation or vehicles.<br><br>The walk proceeded without any <span class="highlight">delays</span> or disruptions. The team successfully arrived at the main office facility at 11:00 a.m. to commence their weekend duties. All team members are now present and accounted for at the office location. Please contact the coordinator if further <span class="highlight">assistance</span> is required regarding today's project schedule.`;
 
 const readingQuestions = [
   {
     "q": "What is the main purpose of the memorandum?",
     "choices": [
-      "To summarize the results of a green commuting initiative",
-      "To announce a change in office working hours",
-      "To request approval for a new parking facility",
-      "To invite staff members to a morning meeting"
+      "To announce a game release",
+      "To report morning activities and arrival details",
+      "To request time off for weekend duties",
+      "To change the location of the main office"
     ],
-    "answer": 0
+    "answer": 1
   },
   {
-    "q": "What did the activity logs show on December 17, 2026?",
+    "q": "What did the coordinator do before leaving for the workplace?",
     "choices": [
-      "More employees walked or cycled to work.",
-      "Fewer staff members completed their morning routines.",
-      "Train delays affected morning attendance.",
-      "Most employees arrived after 9:00 a.m."
+      "Attended a project meeting",
+      "Inspected public transportation",
+      "Played a personal mobile application game",
+      "Prepared a formal lunch"
     ],
-    "answer": 0
+    "answer": 2
   },
   {
-    "q": "According to the passage, what benefit did walking to work provide?",
+    "q": "According to the passage, why did the team walk to the office?",
     "choices": [
-      "Improved mental alertness and overall productivity",
-      "Reduced commuting expenses for the company",
-      "Shorter working hours for participants",
-      "Free breakfast vouchers from management"
+      "Public transit was unavailable.",
+      "To promote wellness and inspect the area.",
+      "Their office vehicles were being repaired.",
+      "It was faster than driving."
     ],
-    "answer": 0
+    "answer": 1
   },
   {
-    "q": "What does management plan to do next quarter?",
+    "q": "What time did the team reach the office facility?",
     "choices": [
-      "Offer additional incentives to support healthy commute habits",
-      "Mandate cycling for all department heads",
-      "Close the parking lot permanently",
-      "Reduce employee salary deductions"
+      "7:00 a.m.",
+      "10:00 a.m.",
+      "10:30 a.m.",
+      "11:00 a.m."
     ],
-    "answer": 0
+    "answer": 3
   },
   {
-    "q": "What are department heads asked to do by the end of the week?",
+    "q": "The word 'departed' in paragraph 2 is closest in meaning to:",
     "choices": [
-      "Submit feedback from their departments",
-      "Purchase new bicycles for their teams",
-      "Revise the company commuting policy",
-      "Log their personal travel times"
+      "Left",
+      "Arrived",
+      "Searched",
+      "Waited"
     ],
     "answer": 0
   }
@@ -469,37 +459,37 @@ const speakingExercises = [
   {
     "target": "I got up at 7:00 a.m. today.",
     "hint": "私は今日、午前7時に起きました。",
-    "focus": "時刻の前に置く前置詞「at」と、起床を表す「get up」の過去形「got up」の発音。"
+    "focus": "時刻を表す at 7:00 a.m. の正しい発音とリズムを意識しましょう。"
   },
   {
-    "target": "I had a light breakfast and got ready for work.",
-    "hint": "軽めの朝食をとって、仕事の準備をしました。",
-    "focus": "「have a light breakfast（軽い朝食をとる）」と「get ready for ~（〜の準備をする）」の連語の確認。"
+    "target": "After waking up, I played Aniimo for a short time.",
+    "hint": "起きた後、短時間Aniimoをプレイしました。",
+    "focus": "前置詞 After の後に動名詞 waking up を続ける表現に慣れましょう。"
   },
   {
-    "target": "After that, I went to the office on foot.",
-    "hint": "その後、徒歩でオフィスへ行きました。",
-    "focus": "「on foot（徒歩で）」の表現と、定冠詞「the office」の発音・リズム。"
+    "target": "Then, Yuine, Kotone, and I prepared to leave.",
+    "hint": "それから、結音と琴音と私は出かける準備をしました。",
+    "focus": "人名と自分を並べるときに自分 (I) を最後に置く順番を意識します。"
   },
   {
-    "target": "Walking in the morning air helped me feel refreshed.",
-    "hint": "朝の空気の中を歩いたことで、気分がリフレッシュしました。",
-    "focus": "動名詞「Walking」を主語にし、「help + 目的語 + 原形動詞（feel）」の構文を意識する点。"
+    "target": "We decided to go to the office on foot.",
+    "hint": "私たちは徒歩でオフィスへ行くことに決めました。",
+    "focus": "「徒歩で」を意味する固定フレーズ on foot を滑らかに発音しましょう。"
   },
   {
-    "target": "I reached my desk around 8:00 a.m. and checked my emails.",
-    "hint": "午前8時ごろにデスクに着き、メールをチェックしました。",
-    "focus": "他動詞「reach（〜に到着する）」には前置詞が不要な点と「around（〜ごろ）」の使い方。"
+    "target": "We set off for the office at 10:30 a.m.",
+    "hint": "私たちは午前10時30分にオフィスに向けて出発しました。",
+    "focus": "set off for ... （…に向けて出発する）の熟語の繋がりを意識します。"
   },
   {
-    "target": "I spent the rest of the day working on an upcoming project.",
-    "hint": "一日の残りの時間は、近々のプロジェクトに取り組んで過ごしました。",
-    "focus": "「spend + 時間 + -ing（〜して時間を過ごす）」と「work on（〜に取り組む）」の組み合わせ。"
+    "target": "Walking together gave us a chance to talk.",
+    "hint": "一緒に歩いたことで、会話する機会が得られました。",
+    "focus": "動名詞 Walking を主語にした自然な英文のイントネーションを学びます。"
   },
   {
-    "target": "I left the office on time and enjoyed a pleasant walk back home.",
-    "hint": "定時に退社し、家までの心地よい歩きを楽しみました。",
-    "focus": "「on time（定時に）」と「walk back home（歩いて家へ戻る）」の自然なフレーズ。"
+    "target": "We arrived at the office around 11:00 a.m.",
+    "hint": "私たちは午前11時ごろにオフィスに到着しました。",
+    "focus": "場所への到着を表す arrive at の結合音（アライヴ・アット）に注目しましょう。"
   }
 ];
 // ==================== STATE ====================
